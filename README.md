@@ -22,6 +22,13 @@ An interactive conversational assistant built to help users with everyday Islami
 <br>
 `HTML` `CSS` `JavaScript` `Python` `Flask` `Aladhan API`
 
+###  🚀 Mini Project
+**[StudyMate](https://github.com/sharmiza/studymate.git) - Student Task Management System**
+<br>
+Student productivity web app for organising assignments, tracking deadlines, planning study time and monitoring progress.
+<br>
+'TypeScript' 'JavaScript' 'CSS' 'HTML'
+
 ### 📬 Get in Touch
 
 **LinkedIn:** [Sharmiza](https://www.linkedin.com/in/sharmiza-saharudin-3545a641a)
